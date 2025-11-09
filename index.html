@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Images/logo@2x.png">
+    <title>Weather</title>
+
+    <!-- ^^CSS Files -->
+    <link rel="stylesheet" href="CSS/all.min.css">
+    <link rel="stylesheet" href="CSS/bootstrap.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- ^^google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="text-white">
+
+    <nav class="navbar navbar-expand-lg nav-bar py-5">
+
+        <div class="container d-flex justify-content-between">
+
+            <div class="logo">
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                    <img src="Images/logo@2x.png" alt="cloud" class="me-3 ">
+                    <div class="logoWeather">
+                        <h1>Weather</h1>
+                        <small>tagline goes here</small>
+                    </div>
+                </a>
+            </div>
+
+            <div class=" " id="navbarNav">
+                <ul class="list-unstyled d-flex justify-content-around ">
+                    <li class=" ">
+                        <a class="nav-link active mx-1" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class=" ">
+                        <a class="nav-link mx-1" href="#">News</a>
+                    </li>
+                    <li class=" ">
+                        <a class="nav-link mx-1" href="#">Live Cameras</a>
+                    </li>
+                    <li class=" ">
+                        <a class="nav-link mx-1" href="#">Photos</a>
+                    </li>
+                    <li class=" ">
+                        <a class="nav-link mx-1" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <div class="headerForImage py-5 " style="background-image: url('Images/banner.png');">
+        <div class="container">
+            <div class=" my-5 position-relative">
+                <input type="text" class="form-control rounded-5 inputCountry" placeholder="Find Your Location..."
+                    aria-label="Recipient’s username" aria-describedby="button-addon2">
+                <button class="border-0 rounded-5 position-absolute inputButton" type="button"
+                    id="button-addon2">Find</button>
+            </div>
+        </div>
+
+
+        <div class="weatherDayes position-relative">
+            <div class="container contaiCards">
+                <div class="row rounded-3 g-0 overflow-hidden">
+                    <div class="col-md-4">
+                        <div class="card cardLeft">
+                            <div class="card-header d-flex justify-content-between">
+                                <div class="dayName dayNameThis">Sunday</div>
+                                <div class="dayDate dayDateDayMonth">2November</div>
+                            </div>
+                            <div class="card-body py-4">
+                                <div class="card-title nameCountry">Cairo</div>
+                                <div class="temperatureNum tempratureCountry">25.36^C</div>
+                                <img src="Images/116.png" alt="sun with cloud" class="caseImageOfDay imageDayOne">
+                                <p class="card-text anySmallFont textDayOne">Partly cloudy</p>
+                                <div class="infoAboutTemp d-flex gap-5">
+                                    <span> <img src="Images/icon-umberella.png" alt="umberella"> 20%</span>
+                                    <span> <img src="Images/icon-wind.png" alt="umberella"> 18Km/h</span>
+                                    <span> <img src="Images/icon-compass.png" alt="umberella"> East</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card cardCenter text-center h-100">
+                            <div class="card-header ">
+                                <div class="dayName dayNameTomorrow">Monday</div>
+                            </div>
+                            <div class="card-body py-4">
+                                <img src="Images/116.png" alt="sun with cloud" class="caseImageOfDay py-2 imageDayTwo">
+                                <div class="temperatureNumForOtherday pt-3 tempratureCountryTwo">25.36^C</div>
+                                <div class="temperatureNumForOtherday2 anySmallFont">25.36^C</div>
+                                <p class="card-text pt-4 textDayTwo">Patchy rain nearby </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card cardRight text-center h-100">
+                            <div class="card-header ">
+                                <div class="dayName dayNameAfterTomorrow">Tuesday</div>
+                            </div>
+                            <div class="card-body py-4">
+                                <img src="Images/113.png" alt="sun with cloud" class="caseImageOfDay py-2 imageDayThree">
+                                <div class="temperatureNumForOtherday pt-3 tempratureCountryThree">25.36^C</div>
+                                <div class="temperatureNumForOtherday2 anySmallFont">25.36^C</div>
+                                <p class="card-text pt-4 textDayThree">Sunny </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <footer class="py-5 ">
+        <div class="container pt-4 ">
+            <div class="row align-items-center ">
+                <div class="col-lg-8">
+                    <div class="  position-relative">
+                        <input type="text" class="form-control rounded-5 inputCountry"
+                            placeholder="Enter Your Email To Subscribe..." aria-label="Recipient’s username"
+                            aria-describedby="button-addon2">
+                        <button class="border-0 rounded-5 position-absolute inputButton" type="button"
+                            id="button-addon2">Subscribe</button>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="socialIcons d-flex justify-content-center column-gap-1">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-google-plus-g"></i>
+                        <i class="fa-brands fa-pinterest"></i>
+                    </div>
+                </div>
+            </div>
+
+            <p class="my-5">Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+        </div>
+    </footer>
+
+
+    <script src="JS/bootstrap.bundle.min.js"></script>
+    <script src="JS/index.js"></script>
+</body>
+
+</html>
