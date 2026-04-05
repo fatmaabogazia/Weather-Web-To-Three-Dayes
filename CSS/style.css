@@ -45,6 +45,8 @@ div {
     color: white;
     font-size: 14px;
     padding: 5px 25px;
+    border: 2px solid transparent;
+    border-radius: 30px;
 }
 
 .nav-link:hover {
@@ -61,6 +63,30 @@ div {
     border: 2px solid #009ad8;
     border-radius: 30px;
     padding: 5px 25px;
+}
+
+.nav-icon-resposive {
+    border: 2px solid transparent;
+    font-size: 16px;
+}
+
+.nav-icon-resposive:hover {
+    border: 2px solid #009ad8;
+    color: #009ad8;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.nav-links-menue {
+    background-color: #262936;
+}
+
+.line-under-navLink {
+    border-bottom: 2px solid #313440;
+}
+
+#drowpDownMenue {
+    display: none;
 }
 
 
@@ -170,6 +196,85 @@ div {
 }
 
 
+
+/*Contact  */
+
+.contactDiv {
+    background-color: #1E202B;
+}
+
+.headerDivContact {
+    background-color: #262936;
+}
+
+.headerDivContact a,
+.headerDivContact p {
+    font-size: 13px;
+    color: #BFC1C8;
+    text-decoration: none;
+    font-weight: 300;
+}
+
+.headerDivContact a:hover {
+    text-decoration: underline;
+}
+
+.left-side-contact {
+    background-color: #262936;
+}
+
+.left-side-contact-top {
+    height: 220px;
+}
+
+.left-side-contact-image1 {
+    width: 12px;
+    height: 19px;
+}
+
+.left-side-contact-image2 {
+    width: 19px;
+    height: 19px;
+}
+
+.left-side-contact-image3 {
+    width: 16px;
+    height: 12px;
+}
+
+.left-side-contact-p1,
+.right-side-contact-p {
+    color: #BFC1BE;
+    font-size: 14px;
+}
+
+.input-contact,
+textarea {
+    border: 2px solid #393C48;
+    outline: none;
+    color: white;
+}
+
+.input-contact:hover,
+textarea:hover {
+    border: 2px solid #009AD8;
+}
+
+.input-contact:focus,
+textarea:focus {
+    border: 2px solid #009AD8;
+}
+
+.input-contact::placeholder,
+textarea::placeholder {
+    color: #757575;
+}
+
+.right-side-contact-button {
+    background-color: #009AD8;
+}
+
+
 /* footer */
 footer {
     background-color: #323544;
@@ -195,4 +300,10 @@ footer {
 
 
 
-/*  */
+@media (min-width: 990px) {
+    .left-side-contact {
+        margin-right: 90px;
+        margin-bottom: 70px;
+        /* margin-left: 70px; */
+    }
+}
